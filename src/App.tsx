@@ -6,14 +6,14 @@ import profile from "../src/assets/images/avatar-jessica.jpeg";
 const userInfo = {
   name: "Jessica Randall",
   place: "London, United Kingdom",
-  role: "Front-end developer and avid reader.",
+  role: '"Front-end developer and avid reader."',
 };
 
 const socialLinks = {
   Github: "https://github.com/suryathink",
   "Frontend Mentor": "https://www.frontendmentor.io/profile/suryathink",
   LinkedIn: "https://www.linkedin.com/in/suryathink/",
-  Twitter: "https://x.com/suryathink",
+  Twitter: "https://x.com/",
   Instagram: "https://www.instagram.com/suryathinks/",
 };
 
@@ -36,8 +36,20 @@ function App() {
           </div>
         </div>
         <div id="socials">
-          <div id="btn">
+          <div className="btn">
             <p>Github</p>
+          </div>
+          <div className="btn">
+            <p>Frontend Mentor</p>
+          </div>
+          <div className="btn">
+            <p>LinkedIn</p>
+          </div>
+          <div className="btn">
+            <p>Twitter</p>
+          </div>
+          <div className="btn">
+            <p>Instagram</p>
           </div>
         </div>
       </div>
