@@ -1,4 +1,3 @@
-import { useState } from "react";
 import "./App.css";
 import "./style.scss";
 import profile from "../src/assets/images/avatar-jessica.jpeg";
