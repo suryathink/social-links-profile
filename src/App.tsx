@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import "./style.scss";
 import profile from "../src/assets/images/avatar-jessica.jpeg";
+import Socials from "./Socials";
 
 const userInfo = {
   name: "Jessica Randall",
@@ -9,13 +10,7 @@ const userInfo = {
   role: '"Front-end developer and avid reader."',
 };
 
-const socialLinks = {
-  Github: "https://github.com/suryathink",
-  "Frontend Mentor": "https://www.frontendmentor.io/profile/suryathink",
-  LinkedIn: "https://www.linkedin.com/in/suryathink/",
-  Twitter: "https://x.com/",
-  Instagram: "https://www.instagram.com/suryathinks/",
-};
+
 
 function App() {
   return (
@@ -35,23 +30,7 @@ function App() {
             </div>
           </div>
         </div>
-        <div id="socials">
-          <div className="btn">
-            <p>Github</p>
-          </div>
-          <div className="btn">
-            <p>Frontend Mentor</p>
-          </div>
-          <div className="btn">
-            <p>LinkedIn</p>
-          </div>
-          <div className="btn">
-            <p>Twitter</p>
-          </div>
-          <div className="btn">
-            <p>Instagram</p>
-          </div>
-        </div>
+          <Socials />
       </div>
     </div>
   );
